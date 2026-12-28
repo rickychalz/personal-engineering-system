@@ -1,7 +1,11 @@
 # Engineering Principles
 
-**Status:** Active  
-**Scope:** All domains and projects, unless a justified and approved exception applies.
+- **ID:** PES-STD-ENG-001
+- **Status:** Active
+- **Priority:** Foundational
+- **Scope:** All domains and projects, unless a justified and approved exception applies.
+- **Enforcement:** Decision-making, design review, and implementation review.
+- **Owner:** Personal Engineering System owner
 
 These principles establish the engineering identity of the system.
 
