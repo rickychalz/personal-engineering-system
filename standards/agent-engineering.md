@@ -1,7 +1,11 @@
 # Agent Engineering Standard
 
-**Status:** Active  
-**Scope:** AI coding and engineering agents operating within this ecosystem.
+- **ID:** PES-STD-AI-001
+- **Status:** Active
+- **Priority:** High
+- **Scope:** AI coding and engineering agents operating within this ecosystem.
+- **Enforcement:** Agent instruction review, task planning, and completion review.
+- **Owner:** Personal Engineering System owner
 
 ## Instruction architecture
 
