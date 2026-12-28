@@ -1,7 +1,11 @@
 # Architecture Principles
 
-**Status:** Active  
-**Scope:** Cross-domain architecture decisions.
+- **ID:** PES-STD-ARCH-001
+- **Status:** Active
+- **Priority:** Foundational
+- **Scope:** Cross-domain architecture decisions.
+- **Enforcement:** Architecture and implementation review; material decisions recorded as ADRs where appropriate.
+- **Owner:** Personal Engineering System owner
 
 ## Boundaries and ownership
 
