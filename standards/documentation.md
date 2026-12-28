@@ -1,7 +1,11 @@
 # Documentation Standard
 
-**Status:** Active  
-**Scope:** All domains and projects.
+- **ID:** PES-STD-DOC-001
+- **Status:** Active
+- **Priority:** High
+- **Scope:** All domains and projects.
+- **Enforcement:** Documentation review and checks against implementation where practical.
+- **Owner:** Personal Engineering System owner
 
 ## Documentation layers
 
