@@ -10,6 +10,22 @@
 - Depend on stable contracts rather than incidental implementation details.
 - Avoid circular dependencies and hidden cross-module coupling.
 
+## Separation of presentation and application logic
+
+User-interface components should primarily present state and communicate user intent. Business rules, application workflows, data access, and side effects must be owned by appropriate non-UI layers rather than embedded in UI components.
+
+This separation does not require UI components to contain no logic. UI-layer responsibilities may include:
+
+- Rendering and composing the interface.
+- Handling user interactions and translating them into application intent.
+- Managing local, transient presentation state.
+- Formatting values for display.
+- Implementing accessibility, animation, and other presentation behavior.
+
+UI components should not become the owners of business rules, domain calculations, data access, or application workflow orchestration.
+
+Each engineering domain defines idiomatic mechanisms for enforcing this boundary. This universal principle establishes responsibility and separation, not a mandatory architecture pattern, state-management library, or naming convention.
+
 ## Abstraction and reuse
 
 - Introduce abstractions in response to demonstrated needs.
