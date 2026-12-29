@@ -7,7 +7,7 @@ This repository governs a personal engineering system. Changes should improve co
 1. Read the relevant standards and governance documents.
 2. Search for an existing standard, decision, or pattern before creating another.
 3. Identify the scope: universal, domain, technology, project, or local.
-4. For a material change, explain the problem, alternatives, impact, migration needs, and validation.
+4. For any change in meaning, explain the problem, alternatives, impact, migration needs, and validation.
 5. Obtain the approval required by [decision authority](governance/decision-authority.md).
 
 ## Change principles

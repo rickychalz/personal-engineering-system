@@ -16,16 +16,15 @@ A material proposal should describe:
 ## Approval and implementation
 
 1. Discover current guidance and affected implementations.
-2. Prepare a proposal and identify conflicts.
-3. Obtain the required approval.
-4. Implement incrementally.
-5. Update canonical documentation and related references.
-6. Verify the result and report limitations.
+2. Write the proposal in [`proposals/`](../proposals/README.md) and identify conflicts.
+3. Get the owner's approval to draft the change.
+4. Make the change on a branch and open a pull request.
+5. It takes effect when the owner merges it.
 
 ## Exceptions
 
-Project-specific exceptions are permitted when justified and approved at the appropriate level. Record the reason, scope, owner, and review or expiry condition where practical. An exception does not automatically become a universal rule.
+An exception needs the owner's approval. Record its rule, reason, scope, and review or expiry condition in the affected repository; it applies once the owner merges that record. It overrides standards only within that scope, never legal or security obligations, and never becomes a universal rule by itself.
 
 ## No silent policy changes
 
-Agents and contributors must not convert recommendations, local conventions, or one-off implementation choices into active standards without following this process.
+Agents and contributors must not convert recommendations, local conventions, or one-off choices into active standards without following this process.

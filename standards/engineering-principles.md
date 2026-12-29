@@ -3,7 +3,7 @@
 - **ID:** PES-STD-ENG-001
 - **Status:** Active
 - **Priority:** Foundational
-- **Scope:** All domains and projects, unless a justified and approved exception applies.
+- **Scope:** All domains and projects, unless an owner-approved [exception](../governance/change-management.md#exceptions) applies.
 - **Enforcement:** Decision-making, design review, and implementation review.
 - **Owner:** Personal Engineering System owner
 
@@ -26,3 +26,4 @@ These principles establish the engineering identity of the system.
 - Make trade-offs explicit when priorities conflict.
 - Treat consistency as a means to reduce cognitive load, not as a reason to force identical designs across different technologies.
 - Preserve working behavior and user changes.
+- Security and data integrity outrank consistency. Flag an unsafe existing pattern instead of copying it; refactor it only when asked.

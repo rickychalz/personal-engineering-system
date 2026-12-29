@@ -9,14 +9,7 @@
 
 ## Instruction architecture
 
-Use layered, progressively disclosed instructions:
-
-1. Universal entry point.
-2. Domain guidance.
-3. Project guidance.
-4. Task-specific skills or instructions.
-
-Load only relevant guidance. Keep entry points concise and link to canonical sources. Agent-specific adapters translate the system into each tool's conventions; they must not redefine engineering policy.
+Load guidance progressively, in the order set by the [agent operating contract](../agents/README.md). Keep entry points concise. Adapters must not redefine engineering policy.
 
 ## Required operating behavior
 
@@ -39,9 +32,7 @@ Use the lightest workflow that adequately manages the task's risk and complexity
 
 ## Autonomy and safety
 
-- Agents may make ordinary implementation decisions within approved standards.
-- Agents must not silently change established standards or architecture.
-- Seek approval for material architectural changes, foundational replacements, and dependencies where domain policy requires it.
+- [Decision authority](../governance/decision-authority.md) is the single source for what needs approval.
 - Preserve user work and inspect diffs before committing.
 - Multi-agent execution is exceptional: use it only when parallelism provides more value than token, coordination, and review costs.
 
