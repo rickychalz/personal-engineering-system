@@ -1,21 +1,19 @@
-# Agent Instructions
+# Agent Operating Contract
 
-This directory defines the universal operating entry point for AI engineering agents.
+This is the entry point for every AI engineering agent.
 
-## Universal operating contract
+## Loading order
 
-1. Read this repository's applicable active standards.
-2. Identify the relevant domain and read its guidance.
-3. Inspect the target project before proposing or changing its architecture.
-4. Discover existing patterns and reuse them when appropriate.
-5. Ask before consequential assumptions or changes outside approved authority.
-6. Implement incrementally and verify the result.
-7. Report changes, verification, incomplete work, and risks.
-
-## Progressive disclosure
-
-Do not load every domain document or skill for every task. Follow links to the smallest relevant set of guidance.
+1. [Decision authority](../governance/decision-authority.md): what you may do without asking.
+2. [Engineering principles](../standards/engineering-principles.md) and [agent engineering](../standards/agent-engineering.md): always.
+3. Only as the task requires:
+   - [Architecture](../standards/architecture-principles.md): structure, boundaries, or dependencies.
+   - [Quality](../standards/engineering-quality.md): any code, data, configuration, or interface change.
+   - [Documentation](../standards/documentation.md): behavior or documentation changes.
+   - [Standards lifecycle](../governance/standards-lifecycle.md) and [change management](../governance/change-management.md): transitions, exceptions, or proposals.
+4. The domain repository listed in [domains.md](../domains.md). If none is listed or you cannot read it, say so in your report and do not guess its rules.
+5. The target project's documentation, configuration, and source.
 
 ## Adapters
 
-Tool-specific files belong in `adapters/` only when an agent needs a distinct entry point or syntax. Adapters reference this canonical policy and must not duplicate or contradict it.
+Tools do not load files from this folder by themselves. Copy the matching [adapter](adapters/README.md) into each project. Adapters point here and must not add policy.

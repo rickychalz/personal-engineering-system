@@ -15,3 +15,7 @@ Do not rewrite history to make an old decision appear current. Create a new ADR 
 ## Template
 
 Use [the ADR template](adr/0000-template.md).
+
+## Records
+
+- [ADR-0001: Agent authority and approval model](adr/0001-agent-authority-and-approval.md)

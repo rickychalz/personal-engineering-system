@@ -29,36 +29,36 @@ These priorities guide decisions; they are not a reason to introduce unnecessary
 
 | Path | Responsibility |
 |---|---|
-| `governance/` | Ownership, authority, lifecycle, and change control |
-| `standards/` | Universal engineering standards |
-| `decisions/` | Architecture and governance decision records |
-| `agents/` | Universal agent instructions and adapter guidance |
-| `skills/` | Cross-domain reusable agent skills |
-| `roadmap/` | Ecosystem initiatives and sequencing |
+| [`agents/`](agents/README.md) | **Agents start here.** Operating contract and tool adapters |
+| [`governance/`](governance/README.md) | Ownership, authority, lifecycle, and change control |
+| [`standards/`](standards/README.md) | Universal engineering standards |
+| [`domains.md`](domains.md) | Registry of domain repositories |
+| [`decisions/`](decisions/README.md) | Architecture and governance decision records |
+| [`proposals/`](proposals/README.md) | Draft changes and draft skills (not authoritative) |
+| [`skills/`](skills/README.md) | Approved cross-domain agent skills |
+| [`roadmap/`](roadmap/README.md) | Ecosystem initiatives and sequencing |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to prepare a change |
 
 ## How to use the system
 
-1. Start with the applicable universal standards in this repository.
-2. Read the relevant domain repository's standards and guidance.
-3. Inspect the target project's own documentation and implementation.
-4. Apply the most specific applicable guidance, respecting the standards hierarchy.
-5. Propose changes to established standards rather than silently changing them.
-
-Agents must use progressive disclosure: load only the guidance relevant to the current task.
+Follow the loading order in the [agent operating contract](agents/README.md).
 
 ## Standards hierarchy
 
-When guidance conflicts, apply this order, subject to applicable law and security obligations:
+When guidance conflicts, apply this order:
 
 1. Legal, regulatory, and security obligations.
-2. Universal standards.
-3. Domain standards.
-4. Technology-specific standards.
-5. Project standards and approved exceptions.
-6. Local implementation choices.
+2. Owner-approved exceptions, only within their recorded scope.
+3. Universal standards.
+4. Domain standards.
+5. Technology-specific standards.
+6. Project standards.
+7. Local implementation choices.
 
-A lower-level rule may refine a higher-level rule, but must not silently contradict it. Record justified exceptions and obtain the approval required by governance.
+A lower level may refine a higher level but must not silently contradict it. See [exceptions](governance/change-management.md#exceptions).
+
+Between universal standards, security and data integrity outrank consistency. Do not copy an insecure or data-corrupting pattern. Flag the existing instance, but do not refactor it unless asked.
 
 ## Status
 
-This repository is the authoritative source for the universal layer of the Personal Engineering System. Domain repositories may link to or summarize relevant rules, but should not redefine universal policy independently.
+This repository is the authoritative source for the universal layer of the Personal Engineering System. Domain repositories may link to or summarize relevant rules, but must not redefine universal policy.
